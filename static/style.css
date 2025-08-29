@@ -1,0 +1,118 @@
+/* Base Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+  display: flex;
+ 
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Centered Glassmorphic Container */
+.container {
+  background: rgba(185, 20, 20, 0.15);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 40px;
+  width: 100%;
+  min-width: 580px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Header */
+h1 {
+  margin-bottom: 24px;
+  font-size: 28px;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+/* Form Styling */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 200px;
+  padding: 14px 16px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+button {
+  background: #6c47ff;
+  color: white;
+  border: none;
+  padding: 14px;
+  font-size: 17px;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #5936e4;
+}
+
+/* Result Box Styling */
+.result {
+  margin-top: 24px;
+  padding: 14px;
+  font-weight: 600;
+  font-size: 20px;
+  border-radius: 8px;
+  background-color: #fff;
+  text-transform: capitalize;
+}
+
+/* Sentiment Colors */
+.result.positive {
+  color: #065f46;
+  background-color: #d1fae5;
+  border: 2px solid #10b981;
+}
+
+.result.negative {
+  color: #991b1b;
+  background-color: #fee2e2;
+  border: 2px solid #ef4444;
+}
+
+.result.neutral {
+  color: #92400e;
+  background-color: #fef3c7;
+  border: 2px solid #f59e0b;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 520px) {
+  .container {
+    padding: 25px 20px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  button, textarea {
+    font-size: 16px;
+  }
+}

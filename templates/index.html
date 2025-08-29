@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sentiment Analysis</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Sentiment Analyzer</h1>
+    
+    <form method="POST" action="/">
+      <textarea name="text" placeholder="Enter your text...">{{ request.form.text or '' }}</textarea>
+      
+      <div class="buttons">
+        <button type="submit" name="action" value="analyze">Analyze</button>
+        <button type="submit" name="action" value="clear">Clear</button>
+      </div>
+    </form>
+
+    {% if sentiment %}
+      <div class="result {{ sentiment }}">
+        {{ sentiment.upper() }}
+      </div>
+    {% endif %}
+  </div>
+</body>
+</html>
